@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HMS • Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.png" class="brand-logo" alt="HMS"/> <span>HMS</span></a>
+      <button id="nav-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="modules.html">Modules</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="btn small">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container">
+        <h1>eHospital Implementation Dashboard</h1>
+        <p class="lead">A snapshot of operations: registrations, admissions and real-time hospital activity.</p>
+      </div>
+    </section>
+
+    <section class="container dashboard-grid">
+      <div class="card stats">
+        <h3>Today's Active Hospitals</h3>
+        <div class="stat-number">136</div>
+
+        <h4>Key numbers</h4>
+        <ul class="stat-list">
+          <li><strong>Patient Registrations:</strong> 51,50,84,604</li>
+          <li><strong>Admissions:</strong> 4,04,57,478</li>
+          <li><strong>Prescriptions:</strong> 1,18,51,395</li>
+          <li><strong>Lab Reports:</strong> 2,22,53,614</li>
+          <li><strong>Discharge Summaries:</strong> 1,64,83,228</li>
+        </ul>
+
+        <p class="small footnote">Numbers above are sample figures to show layout; real systems publish official dashboards. </p>
+      </div>
+
+      <div class="card mapcard">
+        <h3>Active Hospitals — State view</h3>
+        <img src="assets/india-map.png" alt="India map" class="map-img" />
+        <p class="small">Interactive Map  for live data visualization.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>HMS</strong></div>
+      <nav><a style="color: white; text-decoration: none;" href="index.html">Home</a> • <a style="color: white; text-decoration: none;" href="modules.html">Modules</a></nav>
+      <p style="color: white;" class="small">© 2025 Built by Animesh Pandit</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

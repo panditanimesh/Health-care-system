@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HMS • Modules</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- header (same markup as index) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="HMS logo" class="brand-logo" />
+        <span>HMS</span>
+      </a>
+      <button id="nav-toggle" class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="modules.html" class="active">Modules</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="btn small">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container">
+        <h1>Modules — what an HMS contains</h1>
+        <p class="lead">Comprehensive modules to automate hospital workflows and ensure patient safety.</p>
+      </div>
+    </section>
+
+    <section class="container modules-list">
+      <div class="module card">
+        <h3>1. Patient Registration & OPD</h3>
+        <p>Capture patient details, generate UHID, manage appointments and queue numbers. Supports appointment reminders and cancellation.</p>
+      </div>
+
+      <div class="module card">
+        <h3>2. Admission / Discharge / Transfer (IPD)</h3>
+        <p>Full admission lifecycle with bed allocation, care plans, doctor notes and discharge summaries — useful for audits and continuity of care.</p>
+      </div>
+
+      <div class="module card">
+        <h3>3. Billing & Insurance</h3>
+        <p>Modular billing engine with concessions, package rates, and integration points for insurance claims processing and financial reporting.</p>
+      </div>
+
+      <div class="module card">
+        <h3>4. Laboratory Information System (LIS)</h3>
+        <p>Order tests, track samples, auto-publish lab reports to EMR and patient portal. Supports common lab code standards (LOINC).</p>
+      </div>
+
+      <div class="module card">
+        <h3>5. Radiology Information System (RIS)</h3>
+        <p>Schedule imaging, store reports & link to PACS viewers — improves diagnostic turnaround time and accessibility.</p>
+      </div>
+
+      <div class="module card">
+        <h3>6. Pharmacy & Inventory</h3>
+        <p>Stock management, expiry tracking, purchase requests and dispensing bills with barcode support for accuracy.</p>
+      </div>
+
+      <div class="module card">
+        <h3>7. Blood Bank</h3>
+        <p>Donor management, blood component inventory and cross-matching logs to ensure traceability and safety.</p>
+      </div>
+
+      <div class="module card">
+        <h3>8. OT & Scheduling</h3>
+        <p>Operation theatre scheduling, case sheets and equipment/consumable tracking to minimize conflicts and delays.</p>
+      </div>
+
+      <p class="small footnote">
+        Many successful HMS implementations include these modules and follow global healthcare data standards.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>HMS</strong></div>
+      <nav>
+        <a style="color: white; text-decoration: none;" href="index.html">Home</a> •
+        <a style="color: white; text-decoration: none;"  href="dashboard.html">Dashboard</a>
+      </nav>
+      <p style="color: white;" class="small">© 2025 • Built by Animesh Panditt</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

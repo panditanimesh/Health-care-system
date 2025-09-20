@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HMS • Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.png" class="brand-logo" alt="HMS"/> <span>HMS</span></a>
+      <button id="nav-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="modules.html">Modules</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="center-page">
+    <div class="container auth-card">
+      <h2>Login to HMS</h2>
+      <form class="form" onsubmit="event.preventDefault(); alert('This demo uses no backend — implement auth to continue.');">
+        <label>
+          <span>Username</span>
+          <input type="text" required placeholder="your.username" />
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" required placeholder="••••••••" />
+        </label>
+
+        <div class="form-helpers">
+          <!-- <label style="color: black; font-size: 10px;" class="check">Remember me
+            <input type="checkbox" /> </label> -->
+          <a class="small" href="contact.html">Need help?</a>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Sign in</button>
+          <a class="btn ghost" href="index.html">Back</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>HMS</strong></div>
+      <nav><a style="color: white; text-decoration: none;" href="index.html">Home</a> • <a style="color: white; text-decoration: none;"href="modules.html">Modules</a></nav>
+      <p style="color:white" class="small">© 2025 Buid by Animesh Pandit </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

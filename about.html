@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HMS • About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.png" class="brand-logo" alt="HMS"/> <span>HMS</span></a>
+      <button id="nav-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="modules.html">Modules</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container">
+        <h1>About this HMS Project</h1>
+        <p class="lead">Purpose, design decisions and a short roadmap — perfect for explaining on your resume or during an interview.</p>
+      </div>
+    </section>
+
+    <section class="container about-content">
+      <article class="card">
+        <h3>Project Goal</h3>
+        <p>Build a multi-page HMS demo that demonstrates knowledge of web layout, modular page design, responsive UI and basic client-side interactions. The system mirrors real HMIS projects that improve hospital efficiency and patient care.</p>
+      </article>
+
+      <article class="card">
+        <h3>Design & Tech</h3>
+        <ul>
+          <li>HTML5, CSS3 (Flexbox + Grid), light JS for UX</li>
+          <li>Mobile-first, accessible markup, semantic structure</li>
+          <li>Can be extended with a backend (Node/Express + MongoDB) to add real data</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Roadmap </h3>
+        <ol>
+          <li>Implement Registration & Billing flow (frontend + mock JSON API)</li>
+          <li>Add LIS integration & sample PDF reports</li>
+          <li>Build auth (login/register) and role-based UI (admin, doctor, labtech)</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>HMS</strong></div>
+      <nav><a style="color: white; text-decoration: none;"  href="index.html">Home</a> • <a style="color: white; text-decoration: none;"  href="modules.html">Modules</a></nav>
+      <p style="color: white; text-decoration: none;"  class="small">© 2025 Buid by Animesh Pandit</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
